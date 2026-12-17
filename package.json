@@ -15,7 +15,7 @@
 		"@sveltejs/kit": "^3.1.1",
 		"@sveltejs/vite-plugin-svelte": "^6.0.0",
 		"svelte": "^5.57.3",
-		"vite": "^7.3.7"
+		"vite": "^7.3.8"
 	},
 	"description": "Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).",
 	"main": "svelte.config.js",
